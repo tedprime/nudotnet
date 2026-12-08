@@ -100,6 +100,11 @@ export const Events = ({ events }: { events: EventData[] }) => {
               </div>
             </div>
           ))}
+          {events.length > 3 && (
+            <Link href="/News" className="mt-1 self-start text-[#ef6e11] underline">
+              View all news
+            </Link>
+          )}
         </div>
 
         {/* prev and next button  */}
