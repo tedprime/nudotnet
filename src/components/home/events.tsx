@@ -80,9 +80,9 @@ export const Events = ({ events }: { events: EventData[] }) => {
           )}
         </div>
 
-        <div className="mt-3 flex min-w-0 grid-rows-3 flex-col gap-3 lg:mt-0 lg:grid">
-          {events.map((event) => (
-            <div key={event.id} className="h-fit min-w-0 overflow-hidden rounded-md border md:h-full">
+        <div className="mt-3 flex min-w-0 flex-col gap-3 lg:mt-0">
+          {events.slice(0, 3).map((event) => (
+            <div key={event.id} className="h-fit min-w-0 overflow-hidden rounded-md border">
               <p className="px-4 pt-6 text-black/80">{event.date}</p>
               <h4 className="mx-4 my-4 break-words font-semibold">
                 {event.description.length > 200
