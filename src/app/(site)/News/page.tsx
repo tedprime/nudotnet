@@ -73,7 +73,7 @@ export default async function NewsPage() {
 
   return (
     <main className="min-h-screen bg-[#f7f6f2] text-slate-950">
-      <div className="mx-auto w-full max-w-7xl px-4 pb-20 pt-10 sm:px-6 sm:pt-14 lg:px-8">
+      <div className="mx-auto w-full max-w-7xl px-4 pb-20 pt-32 sm:px-6 sm:pt-36 lg:px-8">
         <header className="mb-10 border-b border-slate-900/15 pb-8 sm:mb-12 sm:pb-10">
           <p className="mb-4 text-xs font-bold uppercase tracking-[0.24em] text-[#c95508]">
             TedPrime · News & Perspectives
