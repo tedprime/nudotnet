@@ -72,8 +72,12 @@ export default async function NewsPage() {
   const latestStories = remainingStories.slice(2);
 
   return (
-    <main className="min-h-screen bg-[#f7f6f2] text-slate-950">
-      <div className="mx-auto w-full max-w-7xl px-4 pb-20 pt-32 sm:px-6 sm:pt-36 lg:px-8">
+    <main className="relative isolate min-h-screen bg-[#f7f6f2] text-slate-950">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-24 bg-slate-800"
+      />
+      <div className="relative z-10 mx-auto w-full max-w-7xl px-4 pb-20 pt-32 sm:px-6 sm:pt-36 lg:px-8">
         <header className="mb-10 border-b border-slate-900/15 pb-8 sm:mb-12 sm:pb-10">
           <p className="mb-4 text-xs font-bold uppercase tracking-[0.24em] text-[#c95508]">
             TedPrime · News & Perspectives
